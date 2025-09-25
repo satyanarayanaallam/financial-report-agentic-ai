@@ -1,0 +1,51 @@
+# Core AI/ML Dependencies
+crewai==0.28.8
+openai==1.3.7
+anthropic==0.7.8
+litellm==1.17.0
+
+# Data Processing
+pandas==2.1.4
+numpy==1.24.4
+sqlalchemy==2.0.23
+psycopg2-binary==2.9.9
+pymysql==1.1.0
+
+# Visualization
+matplotlib==3.8.2
+plotly==5.17.0
+seaborn==0.13.0
+
+# Report Generation
+reportlab==4.0.7
+xlsxwriter==3.1.9
+openpyxl==3.1.2
+
+# Evaluation
+deepeval==0.12.0
+
+# Environment & Configuration
+python-dotenv==1.0.0
+pydantic==2.5.0
+pydantic-settings==2.1.0
+
+# Utilities
+requests==2.31.0
+aiohttp==3.9.1
+asyncio==3.4.3
+
+# Development & Testing
+pytest==7.4.3
+pytest-asyncio==0.21.1
+black==23.11.0
+flake8==6.1.0
+
+# Memory & Storage
+redis==5.0.1
+
+# Logging
+loguru==0.7.2
+
+# Jupyter
+jupyter
+notebook
